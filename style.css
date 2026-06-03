@@ -1,0 +1,20 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.meme-container {
+    max-width: 800px;
+    text-align: center;
+    padding: 30px; 
+}
+.meme-image-wrapper {
+    border: 5px solid #ffffff; 
+    margin-bottom: 40px; 
+    display: inline-block;
+}
